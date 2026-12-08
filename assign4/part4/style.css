@@ -29,6 +29,7 @@ h1 {
   color: transparent;
   text-shadow: 0 0 4px white;
 }
+/* Ball count display styling */
 p {
   position: absolute;
   margin: 0;
