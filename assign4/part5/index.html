@@ -28,17 +28,19 @@ Part 5 of Assignment 4: Structuring a feedback form using HTML5 and CSS.
 
   <form>
     <div class="form-section">
-      <h2>Facilities</h2>
+  <h2>Facilities</h2>
 
-      <fieldset>
-        <legend>Was the porridge</legend>
-        <input type="radio" id="porridge-hot" name="porridge" value="hot" checked>
-        <label for="porridge-hot">Too hot?</label>
-        <input type="radio" id="porridge-cold" name="porridge" value="cold">
-        <label for="porridge-cold">Too cold?</label>
-        <input type="radio" id="porridge-right" name="porridge" value="right">
-        <label for="porridge-right">Just right?</label>
-      </fieldset>
+  <fieldset>
+    <legend><!-- First question text --></legend>
+    <input type="radio" id="q1-opt1" name="group1" value="opt1" checked>
+    <label for="q1-opt1"><!-- Option 1 --></label>
+    <input type="radio" id="q1-opt2" name="group1" value="opt2">
+    <label for="q1-opt2"><!-- Option 2 --></label>
+    <input type="radio" id="q1-opt3" name="group1" value="opt3">
+    <label for="q1-opt3"><!-- Option 3 --></label>
+  </fieldset>
+
+  <!-- Repeat <fieldset> with a different name="group2" and checked on the first option -->
 
       <fieldset>
         <legend>Were the beds</legend>
