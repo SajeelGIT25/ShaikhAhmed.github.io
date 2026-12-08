@@ -8,11 +8,11 @@ File: index.html
 Date: 07 December 2026
 Part 5 of Assignment 4: Structuring a feedback form using HTML5 and CSS.
 -->
-    <title>Forms challenge</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Forms challenge</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <h1>We want your feedback!</h1>
 
@@ -26,61 +26,121 @@ Part 5 of Assignment 4: Structuring a feedback form using HTML5 and CSS.
 
   <img src="https://mdn.github.io/shared-assets/images/examples/learn/woodland-strip.jpg" alt="">
 
-  <img src="https://mdn.github.io/shared-assets/images/examples/learn/woodland-strip.jpg" alt="">>
-  <body>
-    We want your feedback!
+  <form>
+    <div class="form-section">
+      <h2>Facilities</h2>
 
-    We're very excited that you visited the little house in the woods,
-    and we want to hear what you thought of it! Please fill in the below
-    sections. You don't need to provide your name or contact details, but
-    if you do, we'll enter you into a prize draw where you'll have a chance
-    to win prizes.
+      <fieldset>
+        <legend>Was the porridge</legend>
+        <input type="radio" id="porridge-hot" name="porridge" value="hot" checked>
+        <label for="porridge-hot">Too hot?</label>
+        <input type="radio" id="porridge-cold" name="porridge" value="cold">
+        <label for="porridge-cold">Too cold?</label>
+        <input type="radio" id="porridge-right" name="porridge" value="right">
+        <label for="porridge-right">Just right?</label>
+      </fieldset>
 
-    --
-    Facilities
+      <fieldset>
+        <legend>Were the beds</legend>
+        <input type="radio" id="beds-hard" name="beds" value="hard" checked>
+        <label for="beds-hard">Too hard?</label>
+        <input type="radio" id="beds-soft" name="beds" value="soft">
+        <label for="beds-soft">Too soft?</label>
+        <input type="radio" id="beds-right" name="beds" value="right">
+        <label for="beds-right">Just right?</label>
+      </fieldset>
 
-    Was the porridge
-    Too hot?
-    Too cold?
-    Just right?
+      <fieldset>
+        <legend>Describe the chairs (select all you agree with)</legend>
+        <input type="checkbox" id="chair-comfy" name="chairs" value="comfy">
+        <label for="chair-comfy">Comfy</label>
+        <input type="checkbox" id="chair-luxurious" name="chairs" value="luxurious">
+        <label for="chair-luxurious">Luxurious</label>
+        <input type="checkbox" id="chair-hitech" name="chairs" value="hi-tech">
+        <label for="chair-hitech">Hi-tech</label>
+        <input type="checkbox" id="chair-pretty" name="chairs" value="pretty">
+        <label for="chair-pretty">Pretty</label>
+        <input type="checkbox" id="chair-majestic" name="chairs" value="majestic">
+        <label for="chair-majestic">Majestic</label>
+      </fieldset>
+    </div>
 
-    Were the beds
-    Too hard?
-    Too soft?
-    Just right?
+    <div class="form-section">
+      <h2>About your hosts</h2>
 
-    Describe the chairs (select all you agree with)
-    Comfy
-    Luxurious
-    Hi-tech
-    Pretty
-    Majestic
-    --
-    About your hosts
+      <div class="separator">
+        <label for="fav-bear">Who's your favorite bear?</label>
+        <select id="fav-bear" name="fav-bear">
+          <option value="papa">Papa bear</option>
+          <option value="mama">Mama bear</option>
+          <option value="junior">Junior</option>
+          <option value="dozer">Dozer</option>
+        </select>
+      </div>
 
-    Who's your favorite bear?
-    Papa bear
-    Mama bear
-    Junior
-    Dozer
+      <div class="separator">
+        <label for="greeting">Which greeting did you prefer?</label>
+        <select id="greeting" name="greeting">
+          <option value="wave">Wave</option>
+          <option value="friendly">Friendly greeting</option>
+          <option value="growl">Growl</option>
+          <option value="claw">Claw marks in the door</option>
+        </select>
+      </div>
+    </div>
 
-    Which greeting did you prefer?
-    Wave
-    Friendly greeting
-    Growl
-    Claw marks in the door
-    --
-    Any other feedback?
+    <div class="form-section">
+      <h2>Any other feedback?</h2>
 
-    Give us your comments
-    --
-    Your details
+      <label for="comments">Give us your comments</label>
+      <br>
+      <textarea id="comments" name="comments"></textarea>
+    </div>
 
-    Name
-    Email
-    Phone
-    --
-    Submit
-    --
-  </body>
-</html>
+    <div class="form-section">
+      <h2>Your details</h2>
+
+      <div class="separator">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name">
+      </div>
+
+      <div class="separator">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+      </div>
+
+      <div class="separator">
+        <label for="phone">Phone</label>
+        <input type="telCreate your Part 5 files inside `assign4/part5/` in your `ShaikhAhmed.github.io` repository on GitHub.com. Because this part starts from the raw text and CSS provided on MDN's **Forms challenge** page (`Learn_web_development/Core/Structuring_content/Forms_challenge`), grab both starter snippets directly from that page for Commit 1, then apply the exact edits below across five commits.
+
+---
+
+## Step 1 (Commit 1): Add the Unmodified Starter Files
+
+In `ShaikhAhmed.github.io`, use **Add file → Create new file** to create both starter files inside `assign4/part5/` and commit with `Part 5 Commit 1: Add unmodified starter files`:
+* **`assign4/part5/index.html`:** Copy the unmodified starter HTML directly from the MDN Forms challenge page.
+* **`assign4/part5/style.css`:** Copy the unmodified starter CSS directly from the MDN Forms challenge page.
+
+---
+
+## Step 2 (Commit 2): Add Required Header Comments & Link the External CSS
+
+Edit both files on GitHub and commit with `Part 5 Commit 2: Add header comments and link stylesheet`:
+* **In `assign4/part5/index.html`:** Replace the top lines so lines 1–4 match the required HTML5 header, insert your comment block right after `<meta charset="utf-8">`, and link `style.css` in `<head>`:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!--
+Name: Sajeel Ahmed
+File: index.html
+Date: 07 December 2026
+Part 5 of Assignment 4: Structuring an accessible HTML5 feedback form.
+-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
