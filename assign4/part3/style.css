@@ -5,6 +5,8 @@ File: style.css
 Date: 04 December 2026
 Stylesheet for Assignment 4 Part 3: Bouncing balls canvas layout.
 */
+
+/* Page reset and full-height canvas container */
 html, body {
   margin: 0;
 }
