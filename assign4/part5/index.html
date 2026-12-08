@@ -6,10 +6,10 @@
 Name: Sajeel Ahmed
 File: index.html
 Date: 07 December 2026
-Part 5 of Assignment 4: Structuring a feedback form using HTML5 and CSS.
+Part 5 of Assignment 4: Accessible HTML5 feedback form.
 -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Forms challenge</title>
+  <title>Feedback Form</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -17,48 +17,44 @@ Part 5 of Assignment 4: Structuring a feedback form using HTML5 and CSS.
   <h1>We want your feedback!</h1>
 
   <p>
-    We're very excited that you visited the
-    <a href="#">little house in the woods</a>, and we want to hear what you
-    thought of it! Please fill in the below sections. You don't need to provide
-    your name or contact details, but if you do, we'll enter you into a
-    <a href="#">prize draw</a> where you'll have a chance to win prizes.
+    Thank you for visiting the <a href="#">little house in the woods</a>. Please
+    share your thoughts in the sections below. Contact details are optional,
+    though providing them enters you into our <a href="#">prize draw</a>.
   </p>
 
-<img src="PASTE_MDN_WOODLAND_IMAGE_URL_HERE" alt="">
+  <img src="woodland-strip.jpg" alt="">
 
-  <form>
+  <form action="#" method="post">
     <div class="form-section">
-  <h2>Facilities</h2>
-
-  <fieldset>
-    <legend><!-- First question text --></legend>
-    <input type="radio" id="q1-opt1" name="group1" value="opt1" checked>
-    <label for="q1-opt1"><!-- Option 1 --></label>
-    <input type="radio" id="q1-opt2" name="group1" value="opt2">
-    <label for="q1-opt2"><!-- Option 2 --></label>
-    <input type="radio" id="q1-opt3" name="group1" value="opt3">
-    <label for="q1-opt3"><!-- Option 3 --></label>
-  </fieldset>
-
-  <!-- Repeat <fieldset> with a different name="group2" and checked on the first option -->
+      <h2>Facilities</h2>
 
       <fieldset>
-        <legend>Were the beds</legend>
-        <input type="radio" id="beds-hard" name="beds" value="hard" checked>
-        <label for="beds-hard">Too hard?</label>
-        <input type="radio" id="beds-soft" name="beds" value="soft">
-        <label for="beds-soft">Too soft?</label>
-        <input type="radio" id="beds-right" name="beds" value="right">
-        <label for="beds-right">Just right?</label>
+        <legend>Porridge temperature</legend>
+        <input type="radio" id="porridge-hot" name="porridge" value="hot" checked>
+        <label for="porridge-hot">Too hot</label>
+        <input type="radio" id="porridge-cold" name="porridge" value="cold">
+        <label for="porridge-cold">Too cold</label>
+        <input type="radio" id="porridge-right" name="porridge" value="right">
+        <label for="porridge-right">Just right</label>
       </fieldset>
 
       <fieldset>
-        <legend>Describe the chairs (select all you agree with)</legend>
+        <legend>Bed firmness</legend>
+        <input type="radio" id="beds-hard" name="beds" value="hard" checked>
+        <label for="beds-hard">Too hard</label>
+        <input type="radio" id="beds-soft" name="beds" value="soft">
+        <label for="beds-soft">Too soft</label>
+        <input type="radio" id="beds-right" name="beds" value="right">
+        <label for="beds-right">Just right</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Chair features (select all that apply)</legend>
         <input type="checkbox" id="chair-comfy" name="chairs" value="comfy">
         <label for="chair-comfy">Comfy</label>
         <input type="checkbox" id="chair-luxurious" name="chairs" value="luxurious">
         <label for="chair-luxurious">Luxurious</label>
-        <input type="checkbox" id="chair-hitech" name="chairs" value="hi-tech">
+        <input type="checkbox" id="chair-hitech" name="chairs" value="hitech">
         <label for="chair-hitech">Hi-tech</label>
         <input type="checkbox" id="chair-pretty" name="chairs" value="pretty">
         <label for="chair-pretty">Pretty</label>
@@ -71,8 +67,8 @@ Part 5 of Assignment 4: Structuring a feedback form using HTML5 and CSS.
       <h2>About your hosts</h2>
 
       <div class="separator">
-        <label for="fav-bear">Who's your favorite bear?</label>
-        <select id="fav-bear" name="fav-bear">
+        <label for="favorite-host">Favorite host</label>
+        <select id="favorite-host" name="favorite-host">
           <option value="papa">Papa bear</option>
           <option value="mama">Mama bear</option>
           <option value="junior">Junior</option>
@@ -81,8 +77,8 @@ Part 5 of Assignment 4: Structuring a feedback form using HTML5 and CSS.
       </div>
 
       <div class="separator">
-        <label for="greeting">Which greeting did you prefer?</label>
-        <select id="greeting" name="greeting">
+        <label for="preferred-greeting">Preferred greeting</label>
+        <select id="preferred-greeting" name="preferred-greeting">
           <option value="wave">Wave</option>
           <option value="friendly">Friendly greeting</option>
           <option value="growl">Growl</option>
@@ -93,8 +89,7 @@ Part 5 of Assignment 4: Structuring a feedback form using HTML5 and CSS.
 
     <div class="form-section">
       <h2>Any other feedback?</h2>
-
-      <label for="comments">Give us your comments</label>
+      <label for="comments">Additional comments</label>
       <br>
       <textarea id="comments" name="comments"></textarea>
     </div>
@@ -103,46 +98,24 @@ Part 5 of Assignment 4: Structuring a feedback form using HTML5 and CSS.
       <h2>Your details</h2>
 
       <div class="separator">
-        <label for="name">Name</label>
-        <input type="text" id="name" name="name">
+        <label for="guest-name">Name</label>
+        <input type="text" id="guest-name" name="guest-name">
       </div>
 
       <div class="separator">
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email">
+        <label for="guest-email">Email</label>
+        <input type="email" id="guest-email" name="guest-email">
       </div>
 
       <div class="separator">
-        <label for="phone">Phone</label>
-        <input type="telCreate your Part 5 files inside `assign4/part5/` in your `ShaikhAhmed.github.io` repository on GitHub.com. Because this part starts from the raw text and CSS provided on MDN's **Forms challenge** page (`Learn_web_development/Core/Structuring_content/Forms_challenge`), grab both starter snippets directly from that page for Commit 1, then apply the exact edits below across five commits.
+        <label for="guest-phone">Phone</label>
+        <input type="tel" id="guest-phone" name="guest-phone">
+      </div>
+    </div>
 
----
-
-## Step 1 (Commit 1): Add the Unmodified Starter Files
-
-In `ShaikhAhmed.github.io`, use **Add file → Create new file** to create both starter files inside `assign4/part5/` and commit with `Part 5 Commit 1: Add unmodified starter files`:
-* **`assign4/part5/index.html`:** Copy the unmodified starter HTML directly from the MDN Forms challenge page.
-* **`assign4/part5/style.css`:** Copy the unmodified starter CSS directly from the MDN Forms challenge page.
-
----
-
-## Step 2 (Commit 2): Add Required Header Comments & Link the External CSS
-
-Edit both files on GitHub and commit with `Part 5 Commit 2: Add header comments and link stylesheet`:
-* **In `assign4/part5/index.html`:** Replace the top lines so lines 1–4 match the required HTML5 header, insert your comment block right after `<meta charset="utf-8">`, and link `style.css` in `<head>`:
-
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<!--
-Name: Sajeel Ahmed
-File: index.html
-Date: 07 December 2026
-Part 5 of Assignment 4: Structuring an accessible HTML5 feedback form.
--->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Feedback form</title>
-  <link rel="stylesheet" href="style.css">
-</head>
+    <div class="form-section">
+      <button type="submit">Submit</button>
+    </div>
+  </form>
+</body>
+</html>
