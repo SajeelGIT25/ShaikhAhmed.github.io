@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!--
+Name: Sajeel Ahmed
+File: index.html
+Date: 07 December 2026
+Part 5 of Assignment 4: Accessible HTML5 feedback form.
+-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>We want your feedback!</h1>
+
+  <p>
+    Thank you for visiting the <a href="#">little house in the woods</a>. Please
+    share your thoughts in the sections below. Contact details are optional,
+    though providing them enters you into our <a href="#">prize draw</a>.
+  </p>
+
+  <img src="woodland-strip.jpg" alt="">
+
+  <form action="#" method="post">
+    <div class="form-section">
+      <h2>Facilities</h2>
+
+      <fieldset>
+        <legend>Porridge temperature</legend>
+        <input type="radio" id="porridge-hot" name="porridge" value="hot" checked>
+        <label for="porridge-hot">Too hot</label>
+        <input type="radio" id="porridge-cold" name="porridge" value="cold">
+        <label for="porridge-cold">Too cold</label>
+        <input type="radio" id="porridge-right" name="porridge" value="right">
+        <label for="porridge-right">Just right</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Bed firmness</legend>
+        <input type="radio" id="beds-hard" name="beds" value="hard" checked>
+        <label for="beds-hard">Too hard</label>
+        <input type="radio" id="beds-soft" name="beds" value="soft">
+        <label for="beds-soft">Too soft</label>
+        <input type="radio" id="beds-right" name="beds" value="right">
+        <label for="beds-right">Just right</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Chair features (select all that apply)</legend>
+        <input type="checkbox" id="chair-comfy" name="chairs" value="comfy">
+        <label for="chair-comfy">Comfy</label>
+        <input type="checkbox" id="chair-luxurious" name="chairs" value="luxurious">
+        <label for="chair-luxurious">Luxurious</label>
+        <input type="checkbox" id="chair-hitech" name="chairs" value="hitech">
+        <label for="chair-hitech">Hi-tech</label>
+        <input type="checkbox" id="chair-pretty" name="chairs" value="pretty">
+        <label for="chair-pretty">Pretty</label>
+        <input type="checkbox" id="chair-majestic" name="chairs" value="majestic">
+        <label for="chair-majestic">Majestic</label>
+      </fieldset>
+    </div>
+
+    <div class="form-section">
+      <h2>About your hosts</h2>
+
+      <div class="separator">
+        <label for="favorite-host">Favorite host</label>
+        <select id="favorite-host" name="favorite-host">
+          <option value="papa">Papa bear</option>
+          <option value="mama">Mama bear</option>
+          <option value="junior">Junior</option>
+          <option value="dozer">Dozer</option>
+        </select>
+      </div>
+
+      <div class="separator">
+        <label for="preferred-greeting">Preferred greeting</label>
+        <select id="preferred-greeting" name="preferred-greeting">
+          <option value="wave">Wave</option>
+          <option value="friendly">Friendly greeting</option>
+          <option value="growl">Growl</option>
+          <option value="claw">Claw marks in the door</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-section">
+      <h2>Any other feedback?</h2>
+      <label for="comments">Additional comments</label>
+      <br>
+      <textarea id="comments" name="comments"></textarea>
+    </div>
+
+    <div class="form-section">
+      <h2>Your details</h2>
+
+      <div class="separator">
+        <label for="guest-name">Name</label>
+        <input type="text" id="guest-name" name="guest-name">
+      </div>
+
+      <div class="separator">
+        <label for="guest-email">Email</label>
+        <input type="email" id="guest-email" name="guest-email">
+      </div>
+
+      <div class="separator">
+        <label for="guest-phone">Phone</label>
+        <input type="tel" id="guest-phone" name="guest-phone">
+      </div>
+    </div>
+
+    <div class="form-section">
+      <button type="submit">Submit</button>
+    </div>
+  </form>
+</body>
+</html>
